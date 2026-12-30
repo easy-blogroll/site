@@ -1,0 +1,33 @@
+{
+  "name": "@easy-blogroll/site",
+  "description": "Easy Blogroll documentation in English and Simplified Chinese",
+  "private": true,
+  "repository": "github:easy-blogroll/site",
+  "type": "module",
+  "scripts": {
+    "build": "vuepress-vite build .",
+    "clean-dev": "vuepress-vite dev . --clean-cache",
+    "dev": "vuepress-vite dev .",
+    "update-package": "pnpm dlx vp-update"
+  },
+  "devDependencies": {
+    "@vuepress/bundler-vite": "2.0.0-rc.33",
+    "sass-embedded": "^2.3.0",
+    "vue": "^3.5.48",
+    "vuepress": "2.0.0-rc.33",
+    "vuepress-theme-hope": "2.0.0-rc.112"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.21.0",
+      "onFail": "download"
+    },
+    "runtime": {
+      "name": "node",
+      "version": "^24.22.1 || ^26.13.0",
+      "onFail": "error"
+    }
+  },
+  "packageManager": "pnpm@12.21.0"
+}
